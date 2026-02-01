@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there, I'm Drishti Singh. 👋
 
-<!--
-**drishh0301/drishh0301** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **CSE student** passionate about building impactful software and exploring new technologies. I love solving problems, contributing to open-source, and learning how things work.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+
+| Category | Skills |
+| :--- | :--- |
+| **Languages** | C, C++, HTML, CSS|
+| **Tools** | Git, GitHub, VS Code |
+| **Interests** | Web Development, App Development, Data Structures & Algorithms |
